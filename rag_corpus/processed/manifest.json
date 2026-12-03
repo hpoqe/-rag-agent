@@ -1,0 +1,48 @@
+{
+  "source_dataset": "DuReader 2.0 (demo split)",
+  "source_url": "https://github.com/baidu/DuReader/tree/master/DuReader-2.0",
+  "license": "DuReader Custom / Apache 2.0 (see repo LICENSE)",
+  "raw_files": [
+    "search.train.json",
+    "search.dev.json"
+  ],
+  "num_documents": 886,
+  "num_chunks": 7964,
+  "num_queries": 195,
+  "chunk_strategy": {
+    "max_chars": 500,
+    "overlap_chars": 60,
+    "split_on": "sentence boundary"
+  },
+  "eval_tags": {
+    "question_type": [
+      "DESCRIPTION",
+      "ENTITY",
+      "YES_NO"
+    ],
+    "fact_or_opinion": [
+      "FACT",
+      "OPINION"
+    ]
+  },
+  "fields": {
+    "documents.jsonl": [
+      "chunk_id",
+      "doc_id",
+      "title",
+      "text",
+      "para_index",
+      "chunk_index",
+      "is_selected",
+      "metadata"
+    ],
+    "eval_set.jsonl": [
+      "query_id",
+      "query",
+      "answers",
+      "reference_doc_ids",
+      "question_type",
+      "fact_or_opinion"
+    ]
+  }
+}
